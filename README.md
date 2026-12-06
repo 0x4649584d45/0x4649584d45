@@ -11,8 +11,12 @@ I'm an astrophysics graduate from the University of St Andrews. I work on foreca
 
 For the taxi project, our best boosting model missed by **10.06 pickups per zone-hour** on average in a rolling December evaluation; using yesterday’s count for the same hour missed by **17.06**. In airfreight, the harder problem has often been deciding whether a comparable price can be observed at all.
 
-**In progress:** [How independently can AI do research?](https://0x4649584d45.github.io/#research) I’m collecting documented cases and asking whether selected results can be reproduced and the human contribution identified.
-
 I work in English and Mandarin. I use Python, pandas, NumPy, scikit-learn and Jupyter for analysis, and Git for collaboration.
+
+## [AI Research Notebook](https://0x4649584d45.github.io/research/)
+
+I started this collection to see how far AI can take a research question when the proof and the code are open to inspection. The first six working papers span mathematics, AI theory and economics. I set the research directions; AI assistants developed the arguments, wrote the code and manuscripts, and carried out the internal checks.
+
+Two ways in: [check the 41-parabola construction](https://github.com/0x4649584d45/ai-research-notebook/tree/main/papers/math-cap), or [follow the four-case argument for bilateral trade](https://github.com/0x4649584d45/ai-research-notebook/tree/main/papers/econ-trade). [Browse all six manuscripts and their code →](https://github.com/0x4649584d45/ai-research-notebook)
 
 [Portfolio and case notes →](https://0x4649584d45.github.io/)
