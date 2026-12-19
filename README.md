@@ -1,22 +1,23 @@
-# Hi, I'm Ningan
+# Hi, I’m Ningan
 
-I'm an astrophysics graduate from the University of St Andrews. I work on forecasting and on the operational decisions a forecast is supposed to help with. Two questions run through my work: **what could we have known at the time, and would knowing it have changed the decision?**
+I’m an astrophysics graduate from the University of St Andrews. I work on forecasting and operational decisions. **What could we have known at the time, and would knowing it have changed the decision?**
 
-| Selected work | My contribution |
-| --- | --- |
-| [Airfreight Outlook](https://github.com/0x4649584d45/airfreight-outlook) | I defined the question for freight-forwarding managers: how much might a rate change, and what does that mean for locking capacity? I redirected a prototype that had drifted into shipment quoting and asked for comparable prices with publication dates. Research and software implementation were developed with Codex. |
-| [NYC taxi demand](https://0x4649584d45.github.io/#taxi) | I led hourly demand modelling on a four-person course team, compared seasonal baselines with regression, boosting and a neural network, and reran the analysis after our shared preprocessing changed. |
-| [From spreadsheets to software](https://0x4649584d45.github.io/#workflow) | I learned a reporting process from colleagues, reconciled conflicting instructions and verified its exceptions. I used an AI coding agent to develop a local C# tool and led debugging and iteration. |
-| [Retail AI Reliability Workbench](https://github.com/0x4649584d45/retail-agent-lab) | When a simulated assistant said two lamps had already been returned, the order record showed only a request. I chose to score the order action and the customer message separately, and required an immediate correction. The recorded trials can be replayed offline. |
+[![Airfreight Outlook: Lock now, or wait? Try the calculator.](airfreight.jpg)](https://0x4649584d45.github.io/airfreight/)
 
-For the taxi project, our best boosting model missed by **10.06 pickups per zone-hour** on average in a rolling December evaluation; using yesterday’s count for the same hour missed by **17.06**. In airfreight, the harder problem has often been deciding whether a comparable price can be observed at all.
+**[Try the airfreight calculator](https://0x4649584d45.github.io/airfreight/)** · [Research and code](https://github.com/0x4649584d45/airfreight-outlook) · **[All work ↗](https://0x4649584d45.github.io/)**
 
-I work in English and Mandarin. I use Python, pandas, NumPy, scikit-learn and Jupyter for analysis, and Git for collaboration.
+I redirected a quotation prototype towards the manager’s decision to buy capacity. I asked for comparable prices with publication dates. Where those are missing, the calculator compares the manager’s own assumptions. Codex implemented the research and software.
 
-## [AI Research Notebook](https://0x4649584d45.github.io/research/)
+### [Retail AI · Did the lamps go back?](https://0x4649584d45.github.io/retail/)
 
-I started this collection to see how far AI can take a research question when the proof and the code are open to inspection. The first six working papers span mathematics, AI theory and economics. I set the research directions; AI assistants developed the arguments, wrote the code and manuscripts, and carried out the internal checks.
+The system registered a request. The agent said the lamps had been returned. I required an immediate correction and separate scores for the action and the customer message. AI ran 294 sessions on simulated orders. [Replay a return](https://0x4649584d45.github.io/retail/#return-case) · [中文案例](https://0x4649584d45.github.io/retail/?lang=zh) · [Code](https://github.com/0x4649584d45/retail-agent-lab)
 
-Two ways in: [check the 41-parabola construction](https://github.com/0x4649584d45/ai-research-notebook/tree/main/papers/math-cap), or [follow the four-case argument for bilateral trade](https://github.com/0x4649584d45/ai-research-notebook/tree/main/papers/econ-trade). [Browse all six manuscripts and their code →](https://github.com/0x4649584d45/ai-research-notebook)
+### [AI Research Notebook · Who sets the price?](https://0x4649584d45.github.io/research/)
 
-[Portfolio and case notes →](https://0x4649584d45.github.io/)
+Change the odds of a seller making the offer and see how much of the gain from trade is guaranteed. I selected the research directions and requested reproducible results. AI assistants developed the arguments, code, manuscripts and checks. [Six working papers](https://0x4649584d45.github.io/research/#mathematics) · [Research repository](https://github.com/0x4649584d45/ai-research-notebook)
+
+### [NYC taxi demand](https://0x4649584d45.github.io/#taxi) · [From spreadsheets to software](https://0x4649584d45.github.io/#workflow)
+
+I led demand modelling on a four-person team. Our boosting model’s mean absolute error was **10.06 pickups per zone-hour**, versus **17.06** using yesterday’s count in a rolling December test. In a separate reporting project, I reconciled conflicting instructions, verified exceptions and led testing of a local C# tool developed with an AI coding agent.
+
+[Portfolio](https://0x4649584d45.github.io/) · [LinkedIn](https://www.linkedin.com/in/ningan-jiang-095012418) · [Email](mailto:ninganjiang@outlook.com)　 /　 English & Mandarin
